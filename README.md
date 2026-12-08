@@ -1,6 +1,8 @@
 # Decathlon · Principles of Management · Expo deck
 
-A Principles of Management group project on Decathlon (India and Singapore), presented as a 3D scrolling deck: the slides ride a slanted runway over a 3D model of Decathlon Andheri West, built from our store visits on 21 October and 29 November 2026.
+**▶ Live deck: [dhruv8091.github.io/decathlon-expo](https://dhruv8091.github.io/decathlon-expo/)**
+
+A Principles of Management group project on Decathlon (India and Singapore), presented as a 3D scrolling deck: the slides stand up one at a time over a 3D model of Decathlon Andheri West, built from our store visits on 21 October and 29 November 2026.
 
 Group: Dhruv, Dhriti, Eshika, Drashti and Divyansh. This is a student project; it is not affiliated with or endorsed by Decathlon.
 
