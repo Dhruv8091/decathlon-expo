@@ -320,30 +320,32 @@ nav.sec button:hover{color:var(--mint)}
       <div class="inner">
         <div class="kick r"><i>03</i>Brand analysis | Strategy and ESG</div>
         <h2 class="r">Cost leadership fits both markets, but India faces rivals and Singapore faces costs</h2>
-        <div class="body r" style="grid-template-columns:1.25fr 1fr">
-          <table>
+        <div class="body r" style="grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;align-content:start;row-gap:12px">
+          <table class="dense">
             <tr><th>SWOT</th><th>India</th><th>Singapore</th></tr>
             <tr><td>Strengths</td><td>Integrated model; ~70% of products made locally</td><td>Low prices; wide range under one roof</td></tr>
             <tr><td>Weaknesses</td><td>Many channels are hard to coordinate</td><td>Not immune to rent and cost increases</td></tr>
             <tr><td>Opportunities</td><td>~200 stores targeted by 2030</td><td>37 locations planned; online share rising</td></tr>
             <tr><td>Threats</td><td>Nike, Adidas, Puma and local rivals</td><td>Niche specialists for serious players</td></tr>
           </table>
-          <div style="display:grid;gap:12px;align-content:start">
-            <div class="card" style="padding:14px 16px">
-              <h3>Five Forces <small>our ratings · <span style="color:#fff">■ India</span> <span style="color:var(--mint)">■ Singapore</span></small></h3>
-              <div class="meter"><span>Rivalry</span><div class="bar"><i style="--w:100%"></i><em>High</em></div><div class="bar sg"><i style="--w:100%"></i><em>High</em></div></div>
-              <div class="meter"><span>New entrants</span><div class="bar"><i style="--w:62%"></i><em>Mod.</em></div><div class="bar sg"><i style="--w:62%"></i><em>Mod.</em></div></div>
-              <div class="meter"><span>Suppliers</span><div class="bar"><i style="--w:40%"></i><em>Low-mod.</em></div><div class="bar sg"><i style="--w:40%"></i><em>Low-mod.</em></div></div>
-              <div class="meter"><span>Buyers</span><div class="bar"><i style="--w:62%"></i><em>Mod.</em></div><div class="bar sg"><i style="--w:100%"></i><em>High</em></div></div>
-              <div class="meter" style="border:0"><span>Substitutes</span><div class="bar"><i style="--w:62%"></i><em>Mod.</em></div><div class="bar sg"><i style="--w:62%"></i><em>Mod.</em></div></div>
-            </div>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
-              <div class="card" style="padding:14px 16px"><h3 style="font-size:18px">Generic strategy</h3><p>Broad cost leadership in both countries <span class="pill" style="margin-top:6px">our view</span></p></div>
-              <div class="card" style="padding:14px 16px"><h3 style="font-size:18px">ESG &amp; CSR</h3><p><b class="num" style="font-size:30px">42%</b> emissions cut targeted by 2030; 1.58 million second-hand products sold in 2025</p></div>
-            </div>
+          <div class="card" style="padding:12px 16px;align-self:start">
+            <h3>Five Forces <small>our ratings · <span style="color:#fff">■ India</span> <span style="color:var(--mint)">■ Singapore</span></small></h3>
+            <div class="meter"><span>Rivalry</span><div class="bar"><i style="--w:100%"></i><em>High</em></div><div class="bar sg"><i style="--w:100%"></i><em>High</em></div></div>
+            <div class="meter"><span>New entrants</span><div class="bar"><i style="--w:62%"></i><em>Mod.</em></div><div class="bar sg"><i style="--w:62%"></i><em>Mod.</em></div></div>
+            <div class="meter"><span>Suppliers</span><div class="bar"><i style="--w:40%"></i><em>Low-mod.</em></div><div class="bar sg"><i style="--w:40%"></i><em>Low-mod.</em></div></div>
+            <div class="meter"><span>Buyers</span><div class="bar"><i style="--w:62%"></i><em>Mod.</em></div><div class="bar sg"><i style="--w:100%"></i><em>High</em></div></div>
+            <div class="meter" style="border:0"><span>Substitutes</span><div class="bar"><i style="--w:62%"></i><em>Mod.</em></div><div class="bar sg"><i style="--w:62%"></i><em>Mod.</em></div></div>
+          </div>
+          <div style="grid-column:1 / -1;display:grid;grid-template-columns:210px 1fr;gap:12px">
+            <div class="card" style="padding:12px 16px"><h3 style="font-size:20px;margin-bottom:6px">Generic strategy</h3><p style="font-size:17px">Broad cost leadership in both countries</p><span class="pill" style="margin-top:6px">our view</span></div>
+            <div class="card esg" style="padding:12px 16px"><h3 style="font-size:20px;margin-bottom:6px">ESG &amp; CSR</h3>
+              <ul style="grid-template-columns:repeat(3,1fr);gap:16px">
+                <li style="font-size:17px"><span class="tag">Group</span><b>42%</b> emissions cut targeted by 2030; 1.58 million second-hand products sold in 2025</li>
+                <li style="font-size:17px"><span class="tag">India</span>Manufacturing priorities: recycled materials, renewable energy, coal elimination, zero liquid discharge in textiles</li>
+                <li style="font-size:17px"><span class="tag">Singapore</span>Second Life and Buy Back programmes; unnecessary packaging removed</li></ul></div>
           </div>
         </div>
-        <div class="foot r"><b>Note:</b> SWOT, Five Forces ratings and strategy labels are our analysis, based on the cited sources. ESG figures are group-wide.<br><b>Source:</b> Goel (2026a); Reuters (2025); Decathlon (n.d.-b); Decathlon (n.d.-d); Bright &amp; Cortes (2019); Institute for Strategy &amp; Competitiveness (n.d.); Tang (2022); Van (2024); Ong (2025)</div>
+        <div class="foot r"><b>Note:</b> SWOT, Five Forces ratings and strategy labels are our analysis, based on the cited sources. Group ESG figures are group-wide; the India priorities are stated aims, not proof every supplier meets them.<br><b>Source:</b> Goel (2026a); Reuters (2025); Decathlon (n.d.-b); Decathlon (n.d.-d); Gopalakrishnan (2026); Khoo (2024); Bright &amp; Cortes (2019); Institute for Strategy &amp; Competitiveness (n.d.); Tang (2022); Van (2024); Ong (2025)</div>
       </div>
     </section>
 
@@ -406,7 +408,7 @@ nav.sec button:hover{color:var(--mint)}
             <li><span class="tag vi">Visit</span>Self and assisted checkout both used on 29 Nov</li></ul>
             <figure class="photo" style="height:150px;margin-top:14px"><img src="img/p03.webp" alt="Three self-checkout terminals"><figcaption>21 Oct: three self-checkout terminals</figcaption></figure></div>
           <div class="card"><h3>Managing diversity</h3><ul>
-            <li><span class="tag ph">Photo</span>Customers of many ages, including children and families</li>
+            <li><span class="tag ph">Photo</span>Customers included children and families (29 Nov)</li>
             <li><span class="tag vi">Visit</span>Wide aisles, a ramp and a lift ease movement</li></ul>
             <figure class="photo" style="height:200px;margin-top:14px"><img src="img/p13.webp" alt="Families walking in a store aisle"><figcaption>29 Nov: families in the aisle</figcaption></figure></div>
           <div class="phone-slot"><div class="phone stand" data-lift="8"><div class="notch"></div><img src="img/p07.webp" alt="In-store sign for the Decathlon app and points"><div class="cap">29 Nov: "Earn Points for Every Move" app sign in store</div></div></div>
@@ -449,7 +451,7 @@ nav.sec button:hover{color:var(--mint)}
           <div class="side-card">
             <div class="flag">India <small>IND</small></div>
             <div class="row"><b>Local product adaptation</b><p>Development centres adapt yoga, fitness, cricket and textile products to local needs</p></div>
-            <div class="row"><b>Seasonal offer</b><p>Diwali Sale (Oct 2025); IPL cricket used to build recall for a summer campaign</p></div>
+            <div class="row"><b>Seasonal offer</b><p>Diwali Sale (Oct 2025); IPL cricket used selectively to build recall for a major campaign</p></div>
             <div class="row hi"><b>Backpack price example · 10 L, website prices</b><p><span class="num">₹299</span> Arpenaz 50 &nbsp;·&nbsp; <span class="num">₹499</span> Arpenaz 100</p></div>
           </div>
           <div class="badge">VS</div>
