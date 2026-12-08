@@ -172,7 +172,7 @@ table.dense td:first-child{white-space:normal;width:150px} /* Forces: long force
 
 /* closing */
 .end .inner{justify-content:flex-end;padding-bottom:40px;transform:translateZ(1px);background:linear-gradient(180deg,rgba(54,67,186,.15),rgba(54,67,186,.75) 55%,var(--blue) 92%)}
-.end .bg{position:absolute;inset:0;background:url(img/p18.webp) center/cover;opacity:.4;filter:grayscale(1)}
+.end .bg{position:absolute;inset:0;background:url(img/p02.webp) center/cover;opacity:.4;filter:grayscale(1)}
 
 .end .big{position:relative;font:900 italic 168px/.86 var(--display);font-stretch:74%;letter-spacing:-.02em}
 .end .big span{color:transparent;-webkit-text-stroke:2px #fff}
@@ -747,13 +747,13 @@ function drawFx(t, speed) {
 
 /* ---------- cover constellation (hubs = slides, leaves = store photos) ---------- */
 const gc = $('#graph'), gx = gc.getContext('2d');
-const thumbs = Array.from({ length: 18 }, (_, i) => { const im = new Image(); im.src = `img/t${pad(i + 1)}.webp`; return im; });
+const thumbs = Array.from({ length: 17 }, (_, i) => { /* t18 is the mall atrium, not the store, so it is left out */ const im = new Image(); im.src = `img/t${pad(i + 1)}.webp`; return im; });
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const hubs = keys.slice(1, N - 1).map((k, i) => {
   const a = i / (N - 2) * Math.PI * 2 + rnd() * .5, rr = .26 + rnd() * .14;
   const h = { k, i: i + 1, x: .52 + Math.cos(a) * rr * .9, y: .42 + Math.sin(a) * rr * .85, leaves: [] };
   const n = 7 + Math.floor(rnd() * 8);
-  for (let j = 0; j < n; j++) { const b = rnd() * Math.PI * 2, d = .05 + rnd() * .11; h.leaves.push({ x: h.x + Math.cos(b) * d, y: h.y + Math.sin(b) * d * 1.1, img: j < 2 ? thumbs[(i * 2 + j) % 18] : null, ph: rnd() * 6 }); }
+  for (let j = 0; j < n; j++) { const b = rnd() * Math.PI * 2, d = .05 + rnd() * .11; h.leaves.push({ x: h.x + Math.cos(b) * d, y: h.y + Math.sin(b) * d * 1.1, img: j < 2 ? thumbs[(i * 2 + j) % thumbs.length] : null, ph: rnd() * 6 }); }
   return h;
 });
 let hover = -1;
